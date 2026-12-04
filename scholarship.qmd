@@ -2,6 +2,14 @@
 title: "Research & Scholarship"
 ---
 
+::: {.callout-important title="School and Community Connections Study" icon=false}
+
+Collaborating on Trystan Leng's project to co-create a contact survey to use in schools in England to understand contact patterns in school children and reduce the spread of infectious diseases.
+
+As part of this ongoing collaboration, I helped produce two engagement videos for students to understand what contact/contact survey mean. More about this can be found in this PLUS article: <https://plus.maths.org/contact-survey>
+
+:::
+
 ::: {.callout-important title="Lighbulb Moments Exhibition" icon=false}
 
 I was invited to contribute to this exciting exhibition for the University of Liverpool’s Victoria Gallery & Museum (VG&M) which celebrates some of the great ideas connected to the city of Liverpool. After visiting the Sydney Jones Special Collections & Archives, teaching materials for Esperanto and travel guides in Esperanto were selected to be displayed in the exhibition alongside a note on how research on this language can help us understand more about revitalising minoritised languages such as Emilian.
@@ -58,6 +66,15 @@ In this project with Stefano Coretta and Simone De Cia, we conducted a first-of-
 <https://www.soscisurvey.de/polentometro/>
 
 :::
+
+::: {.callout-tip title="Editorial Board of PSMO College" icon=false}
+
+-   Editorial Advisory Member at the College Editorial Board of PSMO College
+
+<https://psmocollege.ac.in>
+:::
+
+
 
 ::: {.callout-tip title="International Ecolinguistics Association" icon=false}
 -   Co-convenor   
