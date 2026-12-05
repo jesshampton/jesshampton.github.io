@@ -72,6 +72,8 @@ title: "Publications & Talks"
 
 -   November 2026 — **From Languages of Memory to Languages of Possibility.** A seminar led as part of Geography of Languages, Memory Lab, University of Bologna <https://corsi.unibo.it/2cycle/LanguageSocietyCommunication/notice-board/from-languages-of-memory-to-languages-of-possibility>
 
+- May 2026 — ReproducibiliTea in the HumaniTeas, University of Cologne: **Registered Reports as a model for research: reform theory and practice.** <https://stefanocoretta.github.io/registered-reports>
+
 -   February 2026 — The University of Alabama: **Redefining language, identity, and heritage through an ecolinguistic lens.** Language and Ecology in the Anthropocene: A Symposium on Ecolinguistics. Download the slides [{{< fa cloud-arrow-down >}}](files/Alabama.pptx)
 
 -   November 2025 — University College Dublin: **Endangered Languages in Times of Crisis: The Materialisations of Emilian in Landscapes of Trauma and Erasure.** Download the poster [{{< fa cloud-arrow-down >}}](files/UCD.pdf) Download the slides [{{< fa cloud-arrow-down >}}](files/UCDpres.pptx)
